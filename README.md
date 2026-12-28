@@ -1,30 +1,10 @@
 <p align="center">
-  <img src="./assets/cosmic-header.svg" width="100%" alt="COSMIC TERMINAL — rudra@github" />
+  <code>[ SYSTEM ONLINE ] [ ORBITAL SCAN ACTIVE ]</code>
 </p>
 
-<!-- Pure ASCII Saturn Centerpiece (preserved in preformatted monospace text) -->
-<pre><code>                                                      '
-                             .
-     *   .           +                              .   .
-                  .                                                *
-            .         .
-           .                                               +
-                                %%%%%###**+=-                          .
-        =;:~=--------------=~#######%%%%###*+=-:              '
-       ~:=---  =+++-=~~~~~~~@@@@@@%%%##**+++===-:
-        ~;--- =+=~-++      %%@@@@@@%%%%##**++=-:..
-          ~:--- +=~=+     ##******########**++=-:....,;
-   .         =:=-= +-~+-  %%@@@@%%#*++========--:::... ~=~,;              .
-                 =:=-= +-~+-#%%%%%%####**+=-:......  ==;=- ~~~,;         +
-                      ~:=-=#==~-+*******+++==-::...     ==;-- ~~~,:  .
-          +                *~:~==#*=-~~=+-:::..:::      ==~;=-= ~~~,,
-                            +++++++~,;===--:-===~;;;;;;;~=---=  ~~~:,:
-          .                  :---------::..:~:,,;~======~~~~~~~~;,,,:
-                                --::.........                         .
-
-        .                                                      *
-                  .
-   +            +                                    + .</code></pre>
+<p align="center">
+  <img src="./assets/ascii-saturn.gif" width="100%" alt="Animated panoramic ASCII Saturn rotating in deep space" />
+</p>
 
 <p align="center">
   <img src="./assets/hero-identity.svg" width="100%" alt="rudra@github:~$ whoami — Rudra | Cybersecurity Enthusiast | Developer | CTF Learner" />
