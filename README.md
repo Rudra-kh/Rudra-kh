@@ -64,7 +64,7 @@ Optional stats widget (currently returned 503 during testing — uncomment when 
 -->
 
 <p align="center">
-  <img src="./assets/connect.svg" width="100%" alt="rudra@github:~$ ./connect.sh" />
+  <img src="./assets/connect.svg?v=2" width="100%" alt="rudra@github:~$ ./connect.sh" />
 </p>
 
 <p align="center">
