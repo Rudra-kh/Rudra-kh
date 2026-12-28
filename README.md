@@ -64,17 +64,14 @@ Optional stats widget (currently returned 503 during testing — uncomment when 
 -->
 
 <p align="center">
-  <img src="./assets/connect.svg?v=2" width="100%" alt="rudra@github:~$ ./connect.sh" />
+  <img src="./assets/connect-header.svg" width="100%" alt="rudra@github:~$ ./connect.sh" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rudra-kh"><code>[ GitHub ]</code></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/rudra-khambhayata-7414aa373/"><code>[ LinkedIn ]</code></a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:rudrahk7@gmail.com"><code>[ Email ]</code></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://drive.google.com/file/d/1WmQm6dgdsnyYxK_3BttDXT5tvA2GFMim/view?usp=sharing"><code>[ Resume ]</code></a>
+  <a href="https://github.com/Rudra-kh"><img src="./assets/connect-github.svg" width="24%" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/rudra-khambhayata-7414aa373/"><img src="./assets/connect-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+  <a href="mailto:rudrahk7@gmail.com"><img src="./assets/connect-email.svg" width="24%" alt="Email" /></a>
+  <a href="https://drive.google.com/file/d/1WmQm6dgdsnyYxK_3BttDXT5tvA2GFMim/view?usp=sharing"><img src="./assets/connect-resume.svg" width="24%" alt="Resume" /></a>
 </p>
 
 <br />
