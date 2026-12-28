@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="100%" role="img" aria-label="rudra@github:~$ ls -la ./projects/">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00FF88" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .prompt { font-size: 12.5px; fill: #00FF88; font-weight: 600; }
+      .cmd { font-size: 12.5px; fill: #E6EDF3; }
+      .tag { font-size: 10px; fill: #00C878; letter-spacing: 1px; }
+      .slotTitle { font-size: 12.5px; fill: #E6EDF3; font-weight: 600; }
+      .slotDesc { font-size: 11px; fill: #82918B; }
+      .slotBadge { font-size: 10px; fill: #00C878; }
+      .slotLink { font-size: 10px; fill: #00FF88; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="184" rx="10" fill="#050708"/>
+  <rect x="1" y="1" width="898" height="182" rx="9" fill="#0B1110" stroke="#193B30" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="182" rx="9" fill="url(#grid)"/>
+
+  <!-- Header Strip -->
+  <rect x="1.5" y="1.5" width="897" height="34" rx="8.5" fill="#101A17"/>
+  <rect x="1.5" y="22" width="897" height="14" fill="#101A17"/>
+  <line x1="1.5" y1="36" x2="898.5" y2="36" stroke="#193B30" stroke-width="1"/>
+  <path d="M 1 16 L 1 9 Q 1 1 9 1 L 16 1" fill="none" stroke="#00FF88" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <text x="24" y="23" class="mono">
+    <tspan class="prompt">rudra@github:~$ </tspan>
+    <tspan class="cmd">ls -la ./projects/</tspan>
+  </text>
+  <text x="876" y="22" text-anchor="end" class="mono tag">[REPOSITORIES]</text>
+
+  <!-- Project Slot 01 -->
+  <g transform="translate(24,54)">
+    <rect width="272" height="110" rx="7" fill="#101A17" stroke="#193B30" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="16" y="26" class="mono slotTitle">./slot_01</text>
+    <line x1="16" y1="36" x2="256" y2="36" stroke="#193B30" stroke-width="1"/>
+    <text x="16" y="56" class="mono slotDesc">Short description pending.</text>
+    <text x="16" y="72" class="mono slotDesc">Ready for real repository.</text>
+    <rect x="16" y="83" width="68" height="18" rx="3" fill="#0B1110" stroke="#193B30"/>
+    <text x="50" y="95" text-anchor="middle" class="mono slotBadge">STACK</text>
+    <text x="256" y="96" text-anchor="end" class="mono slotLink">repo -&gt;</text>
+  </g>
+
+  <!-- Project Slot 02 -->
+  <g transform="translate(314,54)">
+    <rect width="272" height="110" rx="7" fill="#101A17" stroke="#193B30" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="16" y="26" class="mono slotTitle">./slot_02</text>
+    <line x1="16" y1="36" x2="256" y2="36" stroke="#193B30" stroke-width="1"/>
+    <text x="16" y="56" class="mono slotDesc">Short description pending.</text>
+    <text x="16" y="72" class="mono slotDesc">Ready for real repository.</text>
+    <rect x="16" y="83" width="68" height="18" rx="3" fill="#0B1110" stroke="#193B30"/>
+    <text x="50" y="95" text-anchor="middle" class="mono slotBadge">STACK</text>
+    <text x="256" y="96" text-anchor="end" class="mono slotLink">repo -&gt;</text>
+  </g>
+
+  <!-- Project Slot 03 -->
+  <g transform="translate(604,54)">
+    <rect width="272" height="110" rx="7" fill="#101A17" stroke="#193B30" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="16" y="26" class="mono slotTitle">./slot_03</text>
+    <line x1="16" y1="36" x2="256" y2="36" stroke="#193B30" stroke-width="1"/>
+    <text x="16" y="56" class="mono slotDesc">Short description pending.</text>
+    <text x="16" y="72" class="mono slotDesc">Ready for real repository.</text>
+    <rect x="16" y="83" width="68" height="18" rx="3" fill="#0B1110" stroke="#193B30"/>
+    <text x="50" y="95" text-anchor="middle" class="mono slotBadge">STACK</text>
+    <text x="256" y="96" text-anchor="end" class="mono slotLink">repo -&gt;</text>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="100%" role="img" aria-label="rudra@github:~$ whoami — Rudra, Cybersecurity Enthusiast | Developer | CTF Learner">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00FF88" stroke-opacity="0.032" stroke-width="0.6"/>
+    </pattern>
+    <radialGradient id="coreGlow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#00C878" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0B1110" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .prompt { font-size: 12.5px; fill: #00FF88; font-weight: 600; }
+      .cmd { font-size: 12.5px; fill: #E6EDF3; }
+      .name { font-size: 38px; fill: #E6EDF3; font-weight: 700; letter-spacing: 5px; }
+      .role { font-size: 13px; fill: #00FF88; font-weight: 600; letter-spacing: 0.8px; }
+      .tagline { font-size: 12.5px; fill: #82918B; font-style: italic; }
+      .meta { font-size: 10.5px; fill: #82918B; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="184" rx="10" fill="#050708"/>
+  <rect x="1" y="1" width="898" height="182" rx="9" fill="#0B1110" stroke="#193B30" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="182" rx="9" fill="url(#grid)"/>
+  <rect x="1" y="1" width="898" height="182" rx="9" fill="url(#coreGlow)"/>
+
+  <!-- Subtle Orbital Arcs -->
+  <ellipse cx="450" cy="195" rx="390" ry="74" fill="none" stroke="#193B30" stroke-width="1" stroke-dasharray="4,7"/>
+  <ellipse cx="450" cy="195" rx="290" ry="52" fill="none" stroke="#00FF88" stroke-opacity="0.14" stroke-width="0.9"/>
+
+  <!-- Stars -->
+  <circle cx="88" cy="36" r="1.1" fill="#E6EDF3" fill-opacity="0.55"/>
+  <circle cx="148" cy="134" r="0.8" fill="#00FF88" fill-opacity="0.5"/>
+  <circle cx="215" cy="24" r="0.7" fill="#E6EDF3" fill-opacity="0.35"/>
+  <circle cx="702" cy="28" r="1.0" fill="#00FF88" fill-opacity="0.45"/>
+  <circle cx="768" cy="142" r="0.9" fill="#E6EDF3" fill-opacity="0.45"/>
+  <circle cx="826" cy="54" r="0.8" fill="#00C878" fill-opacity="0.55"/>
+
+  <!-- Corner Accents -->
+  <path d="M 1 18 L 1 10 Q 1 1 10 1 L 20 1" fill="none" stroke="#00FF88" stroke-opacity="0.75" stroke-width="1.5"/>
+  <path d="M 880 183 L 890 183 Q 899 183 899 174 L 899 166" fill="none" stroke="#00FF88" stroke-opacity="0.75" stroke-width="1.5"/>
+
+  <!-- Command -->
+  <text x="450" y="34" text-anchor="middle" class="mono">
+    <tspan class="prompt">rudra@github:~$ </tspan>
+    <tspan class="cmd">whoami</tspan>
+  </text>
+
+  <!-- Name -->
+  <text x="450" y="88" text-anchor="middle" class="mono name">RUDRA</text>
+
+  <!-- Divider -->
+  <rect x="330" y="102" width="240" height="1.5" rx="0.75" fill="#193B30"/>
+  <rect x="406" y="101.5" width="88" height="2.5" rx="1.25" fill="#00FF88"/>
+
+  <!-- Role & Tagline -->
+  <text x="450" y="128" text-anchor="middle" class="mono role">Cybersecurity Enthusiast  |  Developer  |  CTF Learner</text>
+  <text x="450" y="152" text-anchor="middle" class="mono tagline">&quot;Breaking things to understand how they work.&quot;</text>
+
+  <!-- Bottom Coordinate Line -->
+  <text x="26" y="170" class="mono meta">SHELL // /bin/zsh</text>
+  <text x="874" y="170" text-anchor="end" class="mono meta">NODE // Rudra-kh</text>
+</svg>

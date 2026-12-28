@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="100%" role="img" aria-label="rudra@github:~$ cat about.txt">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00FF88" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .prompt { font-size: 12.5px; fill: #00FF88; font-weight: 600; }
+      .cmd { font-size: 12.5px; fill: #E6EDF3; }
+      .tag { font-size: 10px; fill: #00C878; letter-spacing: 1px; }
+      .body { font-size: 13px; fill: #E6EDF3; }
+      .muted { font-size: 13px; fill: #82918B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="132" rx="10" fill="#050708"/>
+  <rect x="1" y="1" width="898" height="130" rx="9" fill="#0B1110" stroke="#193B30" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="130" rx="9" fill="url(#grid)"/>
+
+  <!-- Header Strip -->
+  <rect x="1.5" y="1.5" width="897" height="34" rx="8.5" fill="#101A17"/>
+  <rect x="1.5" y="22" width="897" height="14" fill="#101A17"/>
+  <line x1="1.5" y1="36" x2="898.5" y2="36" stroke="#193B30" stroke-width="1"/>
+  <path d="M 1 16 L 1 9 Q 1 1 9 1 L 16 1" fill="none" stroke="#00FF88" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <text x="24" y="23" class="mono">
+    <tspan class="prompt">rudra@github:~$ </tspan>
+    <tspan class="cmd">cat about.txt</tspan>
+  </text>
+  <text x="876" y="22" text-anchor="end" class="mono tag">[PROFILE]</text>
+
+  <!-- Left Neon Accent Bar -->
+  <rect x="26" y="56" width="3" height="54" rx="1.5" fill="#00FF88" fill-opacity="0.85"/>
+
+  <text x="46" y="74" class="mono body">I'm a Computer Science student passionate about cybersecurity, understanding</text>
+  <text x="46" y="96" class="mono muted">vulnerabilities, exploring how systems work and building practical tools.</text>
+
+  <!-- Subtle Star Accent -->
+  <circle cx="862" cy="108" r="1" fill="#00FF88" fill-opacity="0.45"/>
+</svg>

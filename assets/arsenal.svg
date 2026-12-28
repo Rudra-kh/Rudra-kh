@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="100%" role="img" aria-label="rudra@github:~$ ls ./arsenal/">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00FF88" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .prompt { font-size: 12.5px; fill: #00FF88; font-weight: 600; }
+      .cmd { font-size: 12.5px; fill: #E6EDF3; }
+      .tag { font-size: 10px; fill: #00C878; letter-spacing: 1px; }
+      .cat { font-size: 11px; fill: #00FF88; font-weight: 600; letter-spacing: 1.2px; }
+      .pillText { font-size: 12px; fill: #E6EDF3; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="226" rx="10" fill="#050708"/>
+  <rect x="1" y="1" width="898" height="224" rx="9" fill="#0B1110" stroke="#193B30" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="224" rx="9" fill="url(#grid)"/>
+
+  <!-- Header Strip -->
+  <rect x="1.5" y="1.5" width="897" height="34" rx="8.5" fill="#101A17"/>
+  <rect x="1.5" y="22" width="897" height="14" fill="#101A17"/>
+  <line x1="1.5" y1="36" x2="898.5" y2="36" stroke="#193B30" stroke-width="1"/>
+  <path d="M 1 16 L 1 9 Q 1 1 9 1 L 16 1" fill="none" stroke="#00FF88" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <text x="24" y="23" class="mono">
+    <tspan class="prompt">rudra@github:~$ </tspan>
+    <tspan class="cmd">ls ./arsenal/</tspan>
+  </text>
+  <text x="876" y="22" text-anchor="end" class="mono tag">[TECH STACK]</text>
+
+  <!-- Card 1: Languages -->
+  <g transform="translate(24,54)">
+    <rect width="416" height="72" rx="7" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <text x="16" y="24" class="mono cat">// LANGUAGES</text>
+    <rect x="16" y="36" width="82" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="57" y="52" text-anchor="middle" class="mono pillText">Python</text>
+    <rect x="108" y="36" width="64" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="140" y="52" text-anchor="middle" class="mono pillText">C++</text>
+    <rect x="182" y="36" width="106" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="235" y="52" text-anchor="middle" class="mono pillText">JavaScript</text>
+  </g>
+
+  <!-- Card 2: Operating Systems -->
+  <g transform="translate(460,54)">
+    <rect width="416" height="72" rx="7" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <text x="16" y="24" class="mono cat">// OPERATING SYSTEMS</text>
+    <rect x="16" y="36" width="82" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="57" y="52" text-anchor="middle" class="mono pillText">Linux</text>
+    <rect x="108" y="36" width="90" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="153" y="52" text-anchor="middle" class="mono pillText">Windows</text>
+  </g>
+
+  <!-- Card 3: Security Tools -->
+  <g transform="translate(24,138)">
+    <rect width="416" height="72" rx="7" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <text x="16" y="24" class="mono cat">// SECURITY TOOLS</text>
+    <rect x="16" y="36" width="100" height="24" rx="4" fill="#0B1110" stroke="#00C878" stroke-opacity="0.55"/>
+    <text x="66" y="52" text-anchor="middle" class="mono pillText">Wireshark</text>
+    <rect x="126" y="36" width="106" height="24" rx="4" fill="#0B1110" stroke="#00C878" stroke-opacity="0.55"/>
+    <text x="179" y="52" text-anchor="middle" class="mono pillText">Burp Suite</text>
+    <rect x="242" y="36" width="76" height="24" rx="4" fill="#0B1110" stroke="#00C878" stroke-opacity="0.55"/>
+    <text x="280" y="52" text-anchor="middle" class="mono pillText">Nmap</text>
+  </g>
+
+  <!-- Card 4: Development Tools -->
+  <g transform="translate(460,138)">
+    <rect width="416" height="72" rx="7" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <text x="16" y="24" class="mono cat">// DEVELOPMENT TOOLS</text>
+    <rect x="16" y="36" width="60" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="46" y="52" text-anchor="middle" class="mono pillText">Git</text>
+    <rect x="86" y="36" width="84" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="128" y="52" text-anchor="middle" class="mono pillText">GitHub</text>
+    <rect x="180" y="36" width="84" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="222" y="52" text-anchor="middle" class="mono pillText">Docker</text>
+    <rect x="274" y="36" width="90" height="24" rx="4" fill="#0B1110" stroke="#193B30"/>
+    <text x="319" y="52" text-anchor="middle" class="mono pillText">VS Code</text>
+  </g>
+</svg>

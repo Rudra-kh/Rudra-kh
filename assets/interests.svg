@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="100%" role="img" aria-label="rudra@github:~$ cat interests.txt">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00FF88" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .prompt { font-size: 12.5px; fill: #00FF88; font-weight: 600; }
+      .cmd { font-size: 12.5px; fill: #E6EDF3; }
+      .tag { font-size: 10px; fill: #00C878; letter-spacing: 1px; }
+      .idx { font-size: 10.5px; fill: #00FF88; font-weight: 600; }
+      .label { font-size: 12.5px; fill: #E6EDF3; font-weight: 500; }
+      .sub { font-size: 10px; fill: #82918B; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="176" rx="10" fill="#050708"/>
+  <rect x="1" y="1" width="898" height="174" rx="9" fill="#0B1110" stroke="#193B30" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="174" rx="9" fill="url(#grid)"/>
+
+  <!-- Header Strip -->
+  <rect x="1.5" y="1.5" width="897" height="34" rx="8.5" fill="#101A17"/>
+  <rect x="1.5" y="22" width="897" height="14" fill="#101A17"/>
+  <line x1="1.5" y1="36" x2="898.5" y2="36" stroke="#193B30" stroke-width="1"/>
+  <path d="M 1 16 L 1 9 Q 1 1 9 1 L 16 1" fill="none" stroke="#00FF88" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <text x="24" y="23" class="mono">
+    <tspan class="prompt">rudra@github:~$ </tspan>
+    <tspan class="cmd">cat interests.txt</tspan>
+  </text>
+  <text x="876" y="22" text-anchor="end" class="mono tag">[DOMAINS // 06]</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(24,54)">
+    <rect width="272" height="46" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <rect x="0" y="10" width="2.5" height="26" rx="1.2" fill="#00FF88"/>
+    <text x="16" y="22" class="mono idx">01</text>
+    <text x="16" y="37" class="mono sub">domain.web</text>
+    <text x="44" y="22" class="mono label">Web Application Security</text>
+  </g>
+  <g transform="translate(314,54)">
+    <rect width="272" height="46" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <rect x="0" y="10" width="2.5" height="26" rx="1.2" fill="#00C878"/>
+    <text x="16" y="22" class="mono idx">02</text>
+    <text x="16" y="37" class="mono sub">domain.offsec</text>
+    <text x="44" y="22" class="mono label">Ethical Hacking</text>
+  </g>
+  <g transform="translate(604,54)">
+    <rect width="272" height="46" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <rect x="0" y="10" width="2.5" height="26" rx="1.2" fill="#00FF88"/>
+    <text x="16" y="22" class="mono idx">03</text>
+    <text x="16" y="37" class="mono sub">domain.pentest</text>
+    <text x="44" y="22" class="mono label">Penetration Testing</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(24,112)">
+    <rect width="272" height="46" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <rect x="0" y="10" width="2.5" height="26" rx="1.2" fill="#00C878"/>
+    <text x="16" y="22" class="mono idx">04</text>
+    <text x="16" y="37" class="mono sub">domain.netsec</text>
+    <text x="44" y="22" class="mono label">Network Security</text>
+  </g>
+  <g transform="translate(314,112)">
+    <rect width="272" height="46" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <rect x="0" y="10" width="2.5" height="26" rx="1.2" fill="#00FF88"/>
+    <text x="16" y="22" class="mono idx">05</text>
+    <text x="16" y="37" class="mono sub">domain.ctf</text>
+    <text x="44" y="22" class="mono label">CTF Challenges</text>
+  </g>
+  <g transform="translate(604,112)">
+    <rect width="272" height="46" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1"/>
+    <rect x="0" y="10" width="2.5" height="26" rx="1.2" fill="#00C878"/>
+    <text x="16" y="22" class="mono idx">06</text>
+    <text x="16" y="37" class="mono sub">domain.auto</text>
+    <text x="44" y="22" class="mono label">Security Automation</text>
+  </g>
+</svg>
