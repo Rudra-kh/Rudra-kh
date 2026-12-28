@@ -64,9 +64,17 @@ Optional stats widget (currently returned 503 during testing — uncomment when 
 -->
 
 <p align="center">
-  <a href="https://github.com/Rudra-kh">
-    <img src="./assets/connect.svg" width="100%" alt="rudra@github:~$ ./connect.sh" />
-  </a>
+  <img src="./assets/connect.svg" width="100%" alt="rudra@github:~$ ./connect.sh" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Rudra-kh"><code>[ GitHub ]</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/rudra-khambhayata-7414aa373/"><code>[ LinkedIn ]</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:rudrahk7@gmail.com"><code>[ Email ]</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://drive.google.com/file/d/1WmQm6dgdsnyYxK_3BttDXT5tvA2GFMim/view?usp=sharing"><code>[ Resume ]</code></a>
 </p>
 
 <br />

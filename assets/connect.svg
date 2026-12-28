@@ -9,7 +9,8 @@
       .cmd { font-size: 12.5px; fill: #E6EDF3; }
       .tag { font-size: 10px; fill: #00C878; letter-spacing: 1px; }
       .k { font-size: 11px; fill: #00FF88; font-weight: 600; letter-spacing: 1px; }
-      .v { font-size: 11px; fill: #82918B; }
+      .v { font-size: 11px; fill: #E6EDF3; }
+      .sub { font-size: 9.5px; fill: #82918B; }
     </style>
   </defs>
 
@@ -27,7 +28,7 @@
     <tspan class="prompt">rudra@github:~$ </tspan>
     <tspan class="cmd">./connect.sh</tspan>
   </text>
-  <text x="876" y="22" text-anchor="end" class="mono tag">[COMMS]</text>
+  <text x="876" y="22" text-anchor="end" class="mono tag">[COMMS // 04 ACTIVE]</text>
 
   <!-- Card 1: GitHub -->
   <g transform="translate(24,54)">
@@ -39,25 +40,25 @@
 
   <!-- Card 2: LinkedIn -->
   <g transform="translate(241,54)">
-    <rect width="201" height="64" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1" stroke-dasharray="3,3"/>
-    <circle cx="18" cy="24" r="3" fill="#82918B"/>
+    <rect width="201" height="64" rx="6" fill="#101A17" stroke="#00C878" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="18" cy="24" r="3" fill="#00FF88"/>
     <text x="28" y="28" class="mono k">LINKEDIN</text>
-    <text x="16" y="48" class="mono v">/in/&lt;your-handle&gt;</text>
+    <text x="16" y="48" class="mono v">rudra-khambhayata</text>
   </g>
 
   <!-- Card 3: Email -->
   <g transform="translate(458,54)">
-    <rect width="201" height="64" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1" stroke-dasharray="3,3"/>
-    <circle cx="18" cy="24" r="3" fill="#82918B"/>
+    <rect width="201" height="64" rx="6" fill="#101A17" stroke="#00C878" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="18" cy="24" r="3" fill="#00FF88"/>
     <text x="28" y="28" class="mono k">EMAIL</text>
-    <text x="16" y="48" class="mono v">&lt;your-email&gt;</text>
+    <text x="16" y="48" class="mono v">rudrahk7@gmail.com</text>
   </g>
 
-  <!-- Card 4: CTF / Web -->
+  <!-- Card 4: Resume -->
   <g transform="translate(675,54)">
-    <rect width="201" height="64" rx="6" fill="#101A17" stroke="#193B30" stroke-width="1" stroke-dasharray="3,3"/>
-    <circle cx="18" cy="24" r="3" fill="#82918B"/>
-    <text x="28" y="28" class="mono k">PORTFOLIO / CTF</text>
-    <text x="16" y="48" class="mono v">&lt;your-link&gt;</text>
+    <rect width="201" height="64" rx="6" fill="#101A17" stroke="#00C878" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="18" cy="24" r="3" fill="#00FF88"/>
+    <text x="28" y="28" class="mono k">RESUME</text>
+    <text x="16" y="48" class="mono v">View PDF -&gt;</text>
   </g>
 </svg>
